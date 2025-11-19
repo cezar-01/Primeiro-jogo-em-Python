@@ -1,0 +1,26 @@
+{
+    "cezar": {
+        "atributos": {
+            "For\u00e7a": 16,
+            "Destreza": 8,
+            "Constitui\u00e7\u00e3o": 16,
+            "Intelig\u00eancia": 10,
+            "Sabedoria": 12,
+            "Carisma": 12
+        },
+        "raca": "Humano",
+        "classe": "Guerreiro"
+    },
+    "defdwefsfdf": {
+        "atributos": {
+            "For\u00e7a": 16,
+            "Constitui\u00e7\u00e3o": 16,
+            "Sabedoria": 13,
+            "Destreza": 10,
+            "Intelig\u00eancia": 9,
+            "Carisma": 8
+        },
+        "raca": "Humano",
+        "classe": "Ladr\u00e3o"
+    }
+}
